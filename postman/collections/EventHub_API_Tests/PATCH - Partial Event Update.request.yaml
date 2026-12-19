@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/events/1/
+method: PATCH
+body:
+  type: json
+  content: "{\r\n    \"price\": \"40.00\"\r\n}"
+order: 6000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/events/?category__slug=web-dev
+method: GET
+queryParams:
+  category__slug: web-dev
+order: 10000

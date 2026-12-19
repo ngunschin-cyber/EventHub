@@ -1,0 +1,29 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/events/1/
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Advanced Web Development Conference\",\r
+
+    \    \"description\": \"Updated conference information.\",\r
+
+    \    \"category\": 1,\r
+
+    \    \"organizer\": 1,\r
+
+    \    \"attendees\": [],\r
+
+    \    \"price\": \"45.00\",\r
+
+    \    \"max_capacity\": 100,\r
+
+    \    \"registered_attendees\": 120,\r
+
+    \    \"event_date\": \"2027-01-20T10:00:00+07:00\",\r
+
+    \    \"is_active\": true\r
+
+    }"
+order: 5000

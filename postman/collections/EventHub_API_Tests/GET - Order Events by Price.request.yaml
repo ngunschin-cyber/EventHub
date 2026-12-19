@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/events/?ordering=price
+method: GET
+queryParams:
+  ordering: price
+order: 12000
